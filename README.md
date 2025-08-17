@@ -1,0 +1,1 @@
+Place integration scripts for Figma, Trello, Notion, To-Do, Slack, Glitch, Zapier here
